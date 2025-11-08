@@ -1,0 +1,64 @@
+body {
+    display: flex;
+    flex-direction: column; /* 세로로 정렬 */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #e6f0ff; /* 더 부드러운 하늘색 배경 */
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#game-container {
+    background-color: #fff;
+    border: 15px solid #ffcc00; /* 더더더 굵고 화려한 치킨색 테두리! */
+    border-radius: 35px; /* 모서리 더 둥글게 */
+    padding: 50px; /* 여백 더 넓게 */
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.3); /* 그림자 더 진하게 */
+    text-align: center;
+    margin-bottom: 50px; /* 아래쪽 여백 추가 */
+    max-width: 98vw; /* 화면 꽉 채우기! */
+    max-height: 98vh;
+    overflow: auto; /* 내용이 넘치면 스크롤되도록 */
+}
+
+h1 {
+    color: #e65c00; /* 더 진하고 강력한 오렌지색 제목 */
+    font-size: 4.5em; /* 제목 엄청 크게! */
+    margin-bottom: 30px;
+    text-shadow: 5px 5px 8px rgba(0,0,0,0.45); /* 제목 그림자 효과 더 진하게 */
+}
+
+p {
+    font-size: 1.5em; /* 설명 글씨 크게 */
+    margin-bottom: 35px;
+    color: #555;
+}
+
+#game-info {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 40px;
+    font-weight: bold;
+    font-size: 1.6em; /* 점수, 시간 글씨 크게 */
+    color: #333;
+    background-color: #fffae6; /* 점수판 배경색 */
+    padding: 18px 30px;
+    border-radius: 18px;
+    border: 4px solid #ff9933; /* 테두리 더 진하게 */
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.2);
+}
+
+#scoreDisplay, #timerDisplay {
+    color: #cc2900; /* 점수, 시간 강조색 */
+    font-size: 1.3em; /* 숫자 부분만 좀 더 크게 */
+}
+
+canvas {
+    display: block;
+    border: 6px solid #666; /* 캔버스 테두리 더 강조 */
+    background-color: #f2f2f2; /* 치킨집 내부 느낌 더 밝고 깨끗하게 */
+    margin: 0 auto; /* 캔버스를 중앙 정렬 */
+    box-shadow: 0 0 25px rgba(0,0,0,0.3); /* 캔버스 그림자 */
+}
